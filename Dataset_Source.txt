@@ -7,13 +7,3 @@ Dataset Name: Healthcare Stroke Prediction Dataset
 Dataset Size: 5,110 records and 12 original columns
 
 Dataset Format: CSV
-
-Original Dataset URL: [PASTE THE ORIGINAL DATASET LINK HERE]
-
-Dataset Provider/Author: [ADD PROVIDER NAME]
-
-License: [VERIFY AND ADD DATASET LICENSE]
-
-Usage: Used for educational and portfolio-based descriptive data analysis.
-
-Note: The dataset is used for analytical and educational purposes only. It is not intended for clinical diagnosis or medical decision-making.
